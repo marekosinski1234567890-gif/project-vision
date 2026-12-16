@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: project-vision
+    runtime: node
+    plan: free
+    buildCommand: echo "No build step required"
+    startCommand: node dev-server.js
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        value: qwen/qwen4-35b-a3b

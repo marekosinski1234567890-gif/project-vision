@@ -40,7 +40,9 @@ A browser-based computer-vision app for detecting common objects from a webcam o
 
 ### Production deployment
 
-Deploy to a Node.js serverless host that supports Vercel-style `api/*.js` functions, such as Vercel. The root route is configured in `vercel.json`. Add `OPENROUTER_API_KEY` and `OPENROUTER_MODEL` as server-side environment variables in the hosting dashboard, then redeploy. Serve the app over HTTPS; the browser disables camera access on non-secure origins other than localhost.
+For Render, create a Blueprint from this repository and use `render.yaml`. The service runs `node dev-server.js`; enter `OPENROUTER_API_KEY` when prompted. The model is set in the Blueprint and can be changed in the Render dashboard. Render's free web service may spin down after inactivity.
+
+Alternatively, deploy to a Node.js serverless host that supports Vercel-style `api/*.js` functions, such as Vercel. The root route is configured in `vercel.json`. Add `OPENROUTER_API_KEY` and `OPENROUTER_MODEL` as server-side environment variables in the hosting dashboard, then redeploy. Serve the app over HTTPS; the browser disables camera access on non-secure origins other than localhost.
 
 ## Application features
 
